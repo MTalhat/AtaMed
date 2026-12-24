@@ -211,4 +211,8 @@
     <string name="settings_copy_debug">Hata Ayıklama Bilgisini Kopyala</string>
     <string name="settings_debug_copied">Hata ayıklama bilgisi panoya kopyalandı</string>
     <string name="settings_version_fmt">Sürüm %1$s (%2$d)</string>
+    <string name="settings_developer_credit">Geliştirici · Talha</string>
+    <string name="settings_github_label">GitHub Repo</string>
+    <string name="settings_github_display">github.com/MTalhat/AtaMed</string>
+    <string name="settings_link_copied">Bağlantı panoya kopyalandı</string>
 </resources>

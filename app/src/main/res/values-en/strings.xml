@@ -211,4 +211,8 @@
     <string name="settings_copy_debug">Copy Debug Info</string>
     <string name="settings_debug_copied">Debug info copied to clipboard</string>
     <string name="settings_version_fmt">Version %1$s (%2$d)</string>
+    <string name="settings_developer_credit">Developer · Talha</string>
+    <string name="settings_github_label">GitHub Repo</string>
+    <string name="settings_github_display">github.com/MTalhat/AtaMed</string>
+    <string name="settings_link_copied">Link copied to clipboard</string>
 </resources>

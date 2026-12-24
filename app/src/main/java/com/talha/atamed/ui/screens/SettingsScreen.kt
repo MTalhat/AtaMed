@@ -3,11 +3,14 @@ package com.talha.atamed.ui.screens
 import android.app.AlarmManager
 import android.app.NotificationManager
 import android.content.ActivityNotFoundException
+import android.content.ClipData
+import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.os.Build
 import android.provider.Settings
+import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
@@ -603,11 +606,70 @@ fun SettingsScreen(
                     }
                 }
 
+                val repoDisplay = stringResource(R.string.settings_github_display)
+                val repoUrl = stringResource(R.string.settings_github_url)
+                val linkCopiedMsg = stringResource(R.string.settings_link_copied)
+                Surface(
+                    color = AtaMedColors.SurfaceContainer,
+                    shape = RoundedCornerShape(12.dp),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .heightIn(min = 48.dp)
+                        .clip(RoundedCornerShape(12.dp))
+                        .clickable {
+                            runCatching {
+                                context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(repoUrl)))
+                            }.onFailure {
+                                val cm = context.getSystemService(ClipboardManager::class.java)
+                                cm?.setPrimaryClip(ClipData.newPlainText("AtaMed GitHub", repoUrl))
+                                Toast.makeText(context, linkCopiedMsg, Toast.LENGTH_SHORT).show()
+                            }
+                        },
+                ) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 14.dp, vertical = 12.dp),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = stringResource(R.string.settings_github_label),
+                                color = AtaMedColors.TextPrimary,
+                                fontFamily = AtaMedFontFamily,
+                                fontSize = 13.5.sp,
+                                fontWeight = FontWeight.Medium,
+                            )
+                            Text(
+                                text = repoDisplay,
+                                color = AtaMedColors.ChromePrimary,
+                                fontFamily = AtaMedFontFamily,
+                                fontSize = 11.5.sp,
+                            )
+                        }
+                        Icon(
+                            painter = painterResource(R.drawable.ic_chevron_right),
+                            contentDescription = null,
+                            tint = AtaMedColors.TextSecondary,
+                            modifier = Modifier.size(18.dp),
+                        )
+                    }
+                }
+
                 Text(
                     text = stringResource(R.string.unofficial_disclaimer),
                     color = AtaMedColors.TextMuted,
                     fontFamily = AtaMedFontFamily,
                     fontSize = 11.5.sp,
+                    lineHeight = 15.sp,
+                )
+
+                Text(
+                    text = stringResource(R.string.settings_developer_credit),
+                    color = AtaMedColors.TextMuted,
+                    fontFamily = AtaMedFontFamily,
+                    fontSize = 11.sp,
                     lineHeight = 15.sp,
                 )
             }
