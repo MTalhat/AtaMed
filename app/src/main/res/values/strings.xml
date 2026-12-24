@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AtaMed</string>
+    <string name="unofficial_disclaimer">Bağımsız, resmi olmayan öğrenci uygulamasıdır. Tüm veriler cihazınızda çevrimdışı işlenir.</string>
+    <string name="bootstrap_status">Çekirdek proje hazır · %1$s (%2$d)</string>
+
+    <!-- Alarm engine & notifications -->
+    <string name="channel_alarm_ring_name">Ders Alarmları</string>
+    <string name="channel_alarm_ring_desc">Yaklaşan ders ve sınav alarmları için tam ekran ve yüksek öncelikli uyarılar.</string>
+    <string name="channel_missed_alarm_name">Kaçırılan Alarmlar</string>
+    <string name="channel_missed_alarm_desc">5 dakika sonra otomatik susturulan ders alarmları.</string>
+    <string name="alarm_dismiss">Kapat</string>
+    <string name="alarm_snooze">Ertele (+%1$d dk)</string>
+    <string name="alarm_missed_title">Kaçırılan ders alarmı</string>
+    <string name="alarm_missed_body">%1$s · %2$s (5 dk sonra susturuldu)</string>
+    <string name="alarm_notification_fallback_title">Ders Alarmı: %1$s</string>
+    <string name="alarm_type_practical">Pratik</string>
+    <string name="alarm_type_field">Saha</string>
+    <string name="alarm_type_exam">Sınav</string>
+    <string name="alarm_type_theoretic">Teorik</string>
+    <string name="alarm_lab_coat_hint">Önlük</string>
+    <string name="alarm_snoozed_badge">Ertelenmiş Alarm</string>
+    <string name="alarm_room_unknown">Yer belirtilmedi</string>
+
+    <!-- Navigation & common -->
+    <string name="tab_daily">Günlük</string>
+    <string name="tab_weekly">Haftalık</string>
+    <string name="tab_exams">Sınavlar</string>
+    <string name="action_today">Bugün</string>
+    <string name="action_continue">Devam Et</string>
+    <string name="action_cancel">Vazgeç</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_reset">Sıfırla</string>
+    <string name="action_close">Kapat</string>
+    <string name="action_confirm">Onayla</string>
+    <string name="action_undo">Geri Al</string>
+    <string name="action_understood">Anladım</string>
+    <string name="action_settings">Ayarlar</string>
+    <string name="cd_back">Geri</string>
+    <string name="action_prev_week">Önceki hafta</string>
+    <string name="action_next_week">Sonraki hafta</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Sınıf ve Grubunu Seç</string>
+    <string name="onboarding_subtitle">Çevrimdışı program cihazınızda hazır. İstediğiniz zaman ayarlardan değiştirebilirsiniz.</string>
+    <string name="onboarding_class_label">Sınıf</string>
+    <string name="onboarding_group_label">Grup</string>
+    <string name="onboarding_subgroup_hint">Bu sınıfta alt grup zorunludur; seçtiğiniz alt grup üst grubun ve tüm sınıfın derslerini otomatik devralır.</string>
+    <string name="onboarding_change_title">Sınıf / Grup Değiştir</string>
+    <string name="onboarding_loading">Program hazırlanıyor…</string>
+
+    <!-- Daily & Timeline -->
+    <string name="daily_slot_summary">%1$d ders · %2$s–%3$s</string>
+    <string name="daily_committee_title">%1$s. Kurul · %2$s</string>
+    <string name="daily_exam_short_today">%1$s: bugün</string>
+    <string name="daily_exam_short_days">%1$s: %2$dg</string>
+    <string name="daily_empty_title">Ders yok</string>
+    <string name="daily_empty_subtitle">Bu gün için seçili sınıf ve grupta planlı ders bulunmuyor.</string>
+    <string name="daily_break_minutes">%1$d dk ara</string>
+    <string name="daily_next_alarm">Sonraki alarm: %1$s</string>
+    <string name="daily_alarm_perm_missing">Tam alarm izni kapalı — Ayarlardan açın</string>
+    <string name="badge_canceled">İptal</string>
+    <string name="badge_holiday">Tatil</string>
+    <string name="badge_independent_study">Bağımsız</string>
+    <string name="badge_auto_armed">Oto</string>
+    <string name="badge_manual_alarm">Manuel</string>
+    <string name="badge_conflict">Çelişki</string>
+    <string name="badge_override_edited">Düzenlendi</string>
+    <string name="cd_toggle_alarm">Alarmı aç veya kapat</string>
+    <string name="cd_conflict_details">Çelişki detaylarını göster</string>
+    <string name="cd_filter_class_group">Sınıf ve grup seç</string>
+    <string name="lesson_note_prefix">Not: %1$s</string>
+
+    <!-- Block edit sheet -->
+    <string name="edit_block_title">Ders Ayarları</string>
+    <string name="edit_alarm_section">Alarm</string>
+    <string name="edit_alarm_enabled">Bu ders için alarm</string>
+    <string name="edit_alarm_lead_label">Kaç dk önce çalsın</string>
+    <string name="edit_alarm_lead_chip">%1$d dk</string>
+    <string name="edit_alarm_exact_toggle">Sabit saat kullan</string>
+    <string name="edit_alarm_exact_hint">HH:mm formatında (ör. 07:15)</string>
+    <string name="edit_alarm_custom_label">Özel alarm etiketi (isteğe bağlı)</string>
+    <string name="edit_alarm_blocked_note">Tatil ve bağımsız çalışma blokları için alarm çalmaz.</string>
+    <string name="edit_override_section">Ders Düzenleme</string>
+    <string name="edit_canceled_toggle">İptal olarak işaretle</string>
+    <string name="edit_room_label">Yer (boş bırakırsanız orijinal kullanılır)</string>
+    <string name="edit_start_label">Başlangıç (HH:mm)</string>
+    <string name="edit_end_label">Bitiş (HH:mm)</string>
+    <string name="edit_note_label">Not</string>
+    <string name="edit_invalid_time">Saat formatı HH:mm olmalı ve başlangıç bitişten önce gelmeli.</string>
+    <string name="edit_absence_section">Devamsızlık</string>
+    <string name="edit_absence_add">Devamsızlık +1 (%1$d saat · %2$s)</string>
+    <string name="edit_absence_remove">Bu dersin devamsızlığını kaldır</string>
+    <string name="edit_color_section">Bölüm Rengi</string>
+    <string name="edit_staged_badge">Kaydedilmemiş değişiklik</string>
+
+    <!-- Weekly -->
+    <string name="weekly_slot_count">%1$d saat</string>
+    <string name="weekly_no_classes">Ders yok</string>
+    <string name="weekly_exam_marker">Sınav</string>
+    <string name="weekly_holiday_marker">Tatil</string>
+    <string name="weekly_header_with_num">%1$s · %2$d. Hafta</string>
+    <string name="weekly_open_daily">Günlük görünümde aç</string>
+    <string name="weekly_today_badge">Bugün</string>
+
+    <!-- Exams & Absence -->
+    <string name="exams_header_title">Sınavlar ve Devamsızlık</string>
+    <string name="exams_summary_next_today">Sıradaki: %1$s · bugün</string>
+    <string name="exams_summary_next_days">Sıradaki: %1$s · %2$dg</string>
+    <string name="exams_summary_none">Yaklaşan sınav yok</string>
+    <string name="exams_summary_absence_comm">Kurul %1$s: %2$s / %3$s sa</string>
+    <string name="exams_summary_absence_total">Devamsızlık: %1$s sa</string>
+    <string name="conflict_badge_date">Tarih farkı</string>
+    <string name="conflict_badge_time">Saat farkı</string>
+    <string name="conflict_badge_room">Salon farkı</string>
+    <string name="conflict_badge_missing">Programda yok</string>
+    <string name="conflict_badge_count">%1$d fark</string>
+    <string name="conflict_tap_details">Detay</string>
+    <string name="subtab_exams">Sınavlar</string>
+    <string name="subtab_absence">Devamsızlık</string>
+    <string name="exam_passed">Geçti</string>
+    <string name="exam_today">Bugün</string>
+    <string name="exam_in_days">%1$d gün sonra</string>
+    <string name="exam_no_exams">Bu sınıf için kayıtlı sınav bulunamadı.</string>
+    <string name="conflict_dialog_title">Program Çelişkisi</string>
+    <string name="conflict_source_exam">Sınav Takvimi</string>
+    <string name="conflict_source_timetable">Ders Programı</string>
+    <string name="conflict_severity_high">KRİTİK</string>
+    <string name="conflict_severity_medium">ORTA</string>
+    <string name="conflict_severity_minor">KÜÇÜK</string>
+    <string name="absence_theoretic">Teorik</string>
+    <string name="absence_practical">Pratik</string>
+    <string name="absence_progress_fmt">%1$s / %2$s saat</string>
+    <string name="absence_limit_unset">Limit belirlenmedi</string>
+    <string name="absence_edit_limits">Limitleri düzenle</string>
+    <string name="absence_limit_dialog_title">%1$s. Kurul Devamsızlık Limitleri</string>
+    <string name="absence_practical_note">Excel %%20 hesabı yalnızca teorik saatler üzerinden yapılır; pratik limiti kendi fakülte kuralınıza göre düzenleyin.</string>
+    <string name="absence_pct_anomaly_note">Kurul %%20 devamsızlık sınırı fakülte Excel çizelgesine göre %1$s saat olarak uygulanır.</string>
+    <string name="absence_pct_info_title">Devamsızlık Sınırı Hesabı</string>
+    <string name="absence_pct_info_body">Fakülte Excel çizelgesinde bu kurul için %%20 sınırı %1$s saat olarak belirtilmiştir. Teorik saat hesabı (%2$s × 0,20 = %3$s saat) ile küçük yuvarlama farkı oluştuğunda sizi korumak için Excel\'deki daha güvenli değer (%1$s saat) varsayılan kabul edilir. İsterseniz \"Limitleri düzenle\" üzerinden değiştirebilirsiniz.</string>
+    <string name="absence_deleted_snackbar">Devamsızlık kaydı silindi</string>
+    <string name="cd_delete_absence">Devamsızlık kaydını sil</string>
+    <string name="cd_absence_info">Devamsızlık sınırı açıklaması</string>
+    <string name="absence_recent_logs">Kayıtlı Devamsızlıklar</string>
+    <string name="absence_empty_logs">Henüz devamsızlık kaydı yok.</string>
+    <string name="absence_remove">Sil</string>
+
+    <!-- Import / Orphan sheets -->
+    <string name="import_xlsx_title">Yeni Excel Programı İçe Aktar</string>
+    <string name="import_backup_title">Kullanıcı Yedeğini Geri Yükle</string>
+    <string name="import_meta_line">Akademik yıl: %1$s · %2$d ders · %3$d sınav · %4$d uyarı</string>
+    <string name="import_preserve_note">Mevcut alarmlarınız, iptal/not düzenlemeleriniz, renkleriniz ve devamsızlık kayıtlarınız korunur.</string>
+    <string name="import_backup_line">Sınıf: %1$s %2$s · %3$d alarm · %4$d düzenleme · %5$d devamsızlık</string>
+    <string name="import_backup_note">Resmi ders programı tablosuna dokunulmaz; yalnızca kullanıcı verileriniz güncellenir.</string>
+    <string name="import_success_xlsx">Program güncellendi (%1$s, %2$d ders)</string>
+    <string name="import_success_backup">Yedek geri yüklendi</string>
+    <string name="import_error_prefix">İçe aktarma başarısız: %1$s</string>
+    <string name="orphan_title">Eşleşmeyen Aktif Alarmlar</string>
+    <string name="orphan_body">Yeni programda aşağıdaki %1$d alarmın ders anahtarı artık bulunamadı. Kapatmak veya saklamak ister misiniz?</string>
+    <string name="orphan_disable_all">Hepsini kapat</string>
+    <string name="orphan_keep">Şimdilik koru</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_section_appearance">Görünüm</string>
+    <string name="settings_theme_label">Tema</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="theme_light">Açık</string>
+    <string name="settings_dynamic_color">Material You Renkleri</string>
+    <string name="settings_dynamic_color_desc">Duvar kağıdı rengini yüzeylere, kartlara ve menülere uygular; ders renkleri korunur.</string>
+    <string name="settings_dynamic_color_unavailable">Android 12 ve üzeri gerekir.</string>
+    <string name="settings_section_schedule">Program ve Dosya</string>
+    <string name="settings_class_group_row">Sınıf ve grup</string>
+    <string name="settings_import_xlsx">.xlsx Program İçe Aktar</string>
+    <string name="settings_active_schedule_fmt">Aktif program: %1$s</string>
+    <string name="settings_source_meta">%1$s · %2$s · SHA %3$s</string>
+    <string name="settings_section_tech_info">Teknik ve Sürüm Bilgisi</string>
+    <string name="settings_tech_file_fmt">Kaynak dosya: %1$s</string>
+    <string name="settings_tech_hash_fmt">Dosya özeti (SHA-256): %1$s</string>
+    <string name="settings_tech_schema_fmt">Şema sürümü: v%1$d</string>
+    <string name="settings_section_alarms">Alarm Varsayılanları</string>
+    <string name="settings_default_lead">Varsayılan önceden çalma</string>
+    <string name="settings_default_snooze">Erteleme süresi</string>
+    <string name="settings_auto_arm">Otomatik alarm kuralı</string>
+    <string name="preset_manual">Yalnızca manuel</string>
+    <string name="preset_practicals">Pratik ve sınavlar</string>
+    <string name="preset_first_class">Günün ilk dersi</string>
+    <string name="settings_use_device_tz">Cihazın yerel saat dilimini kullan</string>
+    <string name="settings_use_device_tz_desc">Kapalıyken tüm saatler Europe/Istanbul (UTC+3) olarak sabitlenir.</string>
+    <string name="settings_section_oem">Güvenilir Alarm Kontrol Listesi (3 Adım)</string>
+    <string name="oem_step1_title">1. Tam zamanlı alarm izni</string>
+    <string name="oem_step2_title">2. Kilit ekranında tam ekran uyarı</string>
+    <string name="oem_step3_title">3. Pil ve otomatik başlatma</string>
+    <string name="oem_status_ok">Açık</string>
+    <string name="oem_status_missing">Kapalı</string>
+    <string name="oem_open_settings">Ayarları Aç</string>
+    <string name="oem_tip_xiaomi">Xiaomi/Redmi/POCO (HyperOS/MIUI): Otomatik Başlatma\'yı açın, Pil Tasarrufu\'nu \"Kısıtlama yok\" yapın ve \"Arka planda açılır pencereleri göster\" iznini verin.</string>
+    <string name="oem_tip_samsung">Samsung (OneUI): Ayarlar → Pil → Arka plan kullanım sınırları → \"Hiçbir zaman uyutulmayan uygulamalar\" listesine AtaMed\'i ekleyin.</string>
+    <string name="oem_tip_huawei">Huawei/Honor/Oppo/Realme: Uygulama başlatma / Otomatik başlatma ayarını manuel yönetip arka plan çalışmasına izin verin.</string>
+    <string name="oem_tip_generic">Pil ayarlarından AtaMed için pil optimizasyonunu kapatın.</string>
+    <string name="settings_section_backup">Yedekleme ve Geri Yükleme</string>
+    <string name="settings_export_backup">Yedek Dışa Aktar (.json)</string>
+    <string name="settings_import_backup">Yedek İçe Aktar (.json)</string>
+    <string name="settings_section_language">Dil</string>
+    <string name="lang_system">Otomatik</string>
+    <string name="lang_auto_hint">Otomatik: 1TR–3TR Türkçe, 1EN–3EN English.</string>
+    <string name="lang_tr">Türkçe</string>
+    <string name="lang_en">English</string>
+    <string name="settings_section_support">Destek ve Bilgi</string>
+    <string name="settings_copy_debug">Hata Ayıklama Bilgisini Kopyala</string>
+    <string name="settings_debug_copied">Hata ayıklama bilgisi panoya kopyalandı</string>
+    <string name="settings_version_fmt">Sürüm %1$s (%2$d)</string>
+</resources>

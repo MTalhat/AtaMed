@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AtaMed — Privacy Policy / Gizlilik Politikası</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0b0d12;
+      --surface: #151922;
+      --border: #232938;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #60a5fa;
+      --ok: #4ade80;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #2563eb;
+        --ok: #15803d;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ok);
+      border: 1px solid var(--ok);
+      margin-bottom: 12px;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.96rem;
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.88rem;
+      background: rgba(148, 163, 184, 0.14);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 28px 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <span class="badge">100% Offline · Zero Data Collection</span>
+      <h1>AtaMed Privacy Policy</h1>
+      <p class="muted">
+        Package ID: <code>com.talha.atamed</code> &middot; Effective date: December 24, 2026<br />
+        Canonical URL: <code>https://&lt;github-username&gt;.github.io/AtaMed/privacy-policy.html</code>
+      </p>
+      <p>
+        AtaMed is an independent, unofficial student schedule and class-alarm app. It is not affiliated with or endorsed by Atatürk University.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>1. Data Collection &amp; Network Access</h2>
+      <ul>
+        <li><strong>No data collection:</strong> AtaMed does not collect, store on external servers, sell, or share any personal information, usage analytics, crash reports, advertising identifiers, or device identifiers.</li>
+        <li><strong>No internet permission:</strong> AtaMed does not declare the Android <code>INTERNET</code> permission. The app is technically incapable of sending data over the network.</li>
+        <li><strong>No accounts or cloud sync:</strong> There is no login, registration, backend server, or Google Drive auto-backup (<code>android:allowBackup="false"</code>).</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>2. On-Device Storage &amp; File Handling</h2>
+      <ul>
+        <li>All schedule entries, class/group selections, alarm toggles, custom notes/overrides, department color choices, and attendance counts are stored exclusively in local app storage (SQLite via Room and DataStore Preferences) on your device.</li>
+        <li>When you import an <code>.xlsx</code> timetable file, AtaMed copies it temporarily into the app's private cache directory to parse it offline and deletes the temporary copy immediately after parsing completes.</li>
+        <li>When you export a personal backup <code>.json</code> file, it is generated locally in cache storage and shared only when you explicitly choose a destination via the Android share sheet.</li>
+        <li>Uninstalling AtaMed or clearing app data permanently deletes all locally stored data.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>3. Permissions Explained</h2>
+      <ul>
+        <li><code>SCHEDULE_EXACT_ALARM</code>: Schedules user-enabled class and exam wake-up alarms at exact times (revokable in system Settings; the app never uses <code>USE_EXACT_ALARM</code>).</li>
+        <li><code>USE_FULL_SCREEN_INTENT</code> &amp; <code>POST_NOTIFICATIONS</code>: Displays ringing class alarms on the lock screen (with a heads-up notification fallback if denied) and notifies you if an alarm is auto-silenced after 5 minutes.</li>
+        <li><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>: Plays alarm audio reliably while the alarm is actively ringing.</li>
+        <li><code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>VIBRATE</code>: Re-arms enabled alarms after a reboot/time-zone change/update and vibrates/keeps the CPU awake while an alarm rings.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>4. Contact &amp; Updates</h2>
+      <p>
+        If you have questions about this policy or want to report a privacy concern, please open an issue on the project repository or contact the developer at <code>&lt;contact-email&gt;</code>.
+        Any future changes to this policy will be published at this URL with an updated effective date.
+      </p>
+    </div>
+
+    <hr />
+
+    <div class="card" lang="tr">
+      <span class="badge">%100 Çevrimdışı · Veri Toplanmaz</span>
+      <h2>AtaMed Gizlilik Politikası (Türkçe Özet)</h2>
+      <p>
+        AtaMed bağımsız, resmi olmayan bir öğrenci ders programı ve alarm uygulamasıdır; Atatürk Üniversitesi ile resmi bir bağlantısı yoktur.
+      </p>
+      <ul>
+        <li><strong>Sıfır veri toplama:</strong> Kişisel veri, analitik, reklam kimliği, konum veya çökme raporu toplanmaz ve hiçbir üçüncü tarafla paylaşılmaz.</li>
+        <li><strong>İnternet izni yoktur:</strong> Uygulama Android <code>INTERNET</code> iznini talep etmez; tüm veriler yalnızca cihazınızda yerel olarak (Room/SQLite ve DataStore) saklanır.</li>
+        <li><strong>Dosya içe/dışa aktarma:</strong> İçe aktarılan <code>.xlsx</code> dosyaları geçici önbelleğe kopyalanıp ayrıştırıldıktan hemen sonra silinir. Yedek <code>.json</code> dosyaları yalnızca siz paylaşım ekranından seçtiğinizde dışa aktarılır.</li>
+        <li><strong>İzinler:</strong> Alarm, bildirim, titreşim ve ön plan servisi izinleri yalnızca sizin açtığınız ders/sınav alarmlarını zamanında çaldırmak ve yeniden başlatma sonrasında yeniden kurmak için kullanılır.</li>
+      </ul>
+      <p class="muted">
+        İletişim: <code>&lt;contact-email&gt;</code> &middot; Google Play Veri Güvenliği beyanı: Veri toplanmaz, veri paylaşılmaz.
+      </p>
+    </div>
+  </main>
+</body>
+</html>

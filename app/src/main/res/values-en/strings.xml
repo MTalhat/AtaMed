@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AtaMed</string>
+    <string name="unofficial_disclaimer">Independent, unofficial student app. All data stays offline on your device.</string>
+    <string name="bootstrap_status">Core project ready · %1$s (%2$d)</string>
+
+    <!-- Alarm engine & notifications -->
+    <string name="channel_alarm_ring_name">Class Alarms</string>
+    <string name="channel_alarm_ring_desc">Full-screen and high-priority alerts for upcoming classes and exams.</string>
+    <string name="channel_missed_alarm_name">Missed Alarms</string>
+    <string name="channel_missed_alarm_desc">Class alarms auto-silenced after 5 minutes.</string>
+    <string name="alarm_dismiss">Dismiss</string>
+    <string name="alarm_snooze">Snooze (+%1$d min)</string>
+    <string name="alarm_missed_title">Missed class alarm</string>
+    <string name="alarm_missed_body">%1$s · %2$s (silenced after 5 min)</string>
+    <string name="alarm_notification_fallback_title">Class Alarm: %1$s</string>
+    <string name="alarm_type_practical">Practical</string>
+    <string name="alarm_type_field">Field</string>
+    <string name="alarm_type_exam">Exam</string>
+    <string name="alarm_type_theoretic">Theory</string>
+    <string name="alarm_lab_coat_hint">Lab coat</string>
+    <string name="alarm_snoozed_badge">Snoozed Alarm</string>
+    <string name="alarm_room_unknown">Room TBA</string>
+
+    <!-- Navigation & common -->
+    <string name="tab_daily">Daily</string>
+    <string name="tab_weekly">Weekly</string>
+    <string name="tab_exams">Exams</string>
+    <string name="action_today">Today</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_close">Close</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_understood">Got it</string>
+    <string name="action_settings">Settings</string>
+    <string name="cd_back">Back</string>
+    <string name="action_prev_week">Previous week</string>
+    <string name="action_next_week">Next week</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Choose Your Class &amp; Group</string>
+    <string name="onboarding_subtitle">Your offline schedule is bundled and ready. You can change this anytime in Settings.</string>
+    <string name="onboarding_class_label">Class</string>
+    <string name="onboarding_group_label">Group</string>
+    <string name="onboarding_subgroup_hint">A sub-group is required for this class; it automatically inherits parent-group and whole-class sessions.</string>
+    <string name="onboarding_change_title">Switch Class / Group</string>
+    <string name="onboarding_loading">Preparing schedule…</string>
+
+    <!-- Daily & Timeline -->
+    <string name="daily_slot_summary">%1$d hrs · %2$s–%3$s</string>
+    <string name="daily_committee_title">Committee %1$s · %2$s</string>
+    <string name="daily_exam_short_today">%1$s: today</string>
+    <string name="daily_exam_short_days">%1$s: %2$dd</string>
+    <string name="daily_empty_title">No classes</string>
+    <string name="daily_empty_subtitle">No sessions scheduled for your class and group on this day.</string>
+    <string name="daily_break_minutes">%1$d min break</string>
+    <string name="daily_next_alarm">Next alarm: %1$s</string>
+    <string name="daily_alarm_perm_missing">Exact alarm permission off — enable in Settings</string>
+    <string name="badge_canceled">Canceled</string>
+    <string name="badge_holiday">Holiday</string>
+    <string name="badge_independent_study">Study</string>
+    <string name="badge_auto_armed">Auto</string>
+    <string name="badge_manual_alarm">Manual</string>
+    <string name="badge_conflict">Conflict</string>
+    <string name="badge_override_edited">Edited</string>
+    <string name="cd_toggle_alarm">Toggle alarm</string>
+    <string name="cd_conflict_details">Show conflict details</string>
+    <string name="cd_filter_class_group">Select class and group</string>
+    <string name="lesson_note_prefix">Note: %1$s</string>
+
+    <!-- Block edit sheet -->
+    <string name="edit_block_title">Class Options</string>
+    <string name="edit_alarm_section">Alarm</string>
+    <string name="edit_alarm_enabled">Alarm for this block</string>
+    <string name="edit_alarm_lead_label">Minutes before start</string>
+    <string name="edit_alarm_lead_chip">%1$d min</string>
+    <string name="edit_alarm_exact_toggle">Use fixed clock time</string>
+    <string name="edit_alarm_exact_hint">Format HH:mm (e.g. 07:15)</string>
+    <string name="edit_alarm_custom_label">Custom alarm label (optional)</string>
+    <string name="edit_alarm_blocked_note">Holidays and independent study blocks do not ring.</string>
+    <string name="edit_override_section">Block Override</string>
+    <string name="edit_canceled_toggle">Mark as canceled</string>
+    <string name="edit_room_label">Room (leave blank for original)</string>
+    <string name="edit_start_label">Start (HH:mm)</string>
+    <string name="edit_end_label">End (HH:mm)</string>
+    <string name="edit_note_label">Note</string>
+    <string name="edit_invalid_time">Use HH:mm format with start before end.</string>
+    <string name="edit_absence_section">Attendance</string>
+    <string name="edit_absence_add">Log absence +1 (%1$d hrs · %2$s)</string>
+    <string name="edit_absence_remove">Remove absence for this block</string>
+    <string name="edit_color_section">Department Color</string>
+    <string name="edit_staged_badge">Unsaved changes</string>
+
+    <!-- Weekly -->
+    <string name="weekly_slot_count">%1$d hrs</string>
+    <string name="weekly_no_classes">Free day</string>
+    <string name="weekly_exam_marker">Exam</string>
+    <string name="weekly_holiday_marker">Holiday</string>
+    <string name="weekly_header_with_num">%1$s · Week %2$d</string>
+    <string name="weekly_open_daily">Open in Daily view</string>
+    <string name="weekly_today_badge">Today</string>
+
+    <!-- Exams & Absence -->
+    <string name="exams_header_title">Exams &amp; Attendance</string>
+    <string name="exams_summary_next_today">Next: %1$s · today</string>
+    <string name="exams_summary_next_days">Next: %1$s · %2$dd</string>
+    <string name="exams_summary_none">No upcoming exams</string>
+    <string name="exams_summary_absence_comm">Comm. %1$s: %2$s / %3$s h</string>
+    <string name="exams_summary_absence_total">Absences: %1$s h</string>
+    <string name="conflict_badge_date">Date diff</string>
+    <string name="conflict_badge_time">Time diff</string>
+    <string name="conflict_badge_room">Room diff</string>
+    <string name="conflict_badge_missing">Not listed</string>
+    <string name="conflict_badge_count">%1$d diffs</string>
+    <string name="conflict_tap_details">Details</string>
+    <string name="subtab_exams">Exams</string>
+    <string name="subtab_absence">Absences</string>
+    <string name="exam_passed">Done</string>
+    <string name="exam_today">Today</string>
+    <string name="exam_in_days">In %1$d days</string>
+    <string name="exam_no_exams">No exams found for this class.</string>
+    <string name="conflict_dialog_title">Schedule Conflict</string>
+    <string name="conflict_source_exam">Exam Schedule</string>
+    <string name="conflict_source_timetable">Timetable</string>
+    <string name="conflict_severity_high">HIGH</string>
+    <string name="conflict_severity_medium">MEDIUM</string>
+    <string name="conflict_severity_minor">MINOR</string>
+    <string name="absence_theoretic">Theory</string>
+    <string name="absence_practical">Practical</string>
+    <string name="absence_progress_fmt">%1$s / %2$s hrs</string>
+    <string name="absence_limit_unset">No limit set</string>
+    <string name="absence_edit_limits">Edit limits</string>
+    <string name="absence_limit_dialog_title">Committee %1$s Absence Limits</string>
+    <string name="absence_practical_note">Excel %%20 is calculated on theory hours only; set your practical allowance per faculty policy.</string>
+    <string name="absence_pct_anomaly_note">Committee 20%% absence limit follows the faculty Excel sheet (%1$s hrs).</string>
+    <string name="absence_pct_info_title">Absence Limit Calculation</string>
+    <string name="absence_pct_info_body">The faculty Excel sheet lists the 20%% limit as %1$s hrs for this committee. When that differs slightly from %2$s × 0.20 = %3$s hrs, the safer Excel limit (%1$s hrs) is applied by default. You can customize it via \"Edit limits\".</string>
+    <string name="absence_deleted_snackbar">Absence entry deleted</string>
+    <string name="cd_delete_absence">Delete absence entry</string>
+    <string name="cd_absence_info">Absence limit info</string>
+    <string name="absence_recent_logs">Logged Absences</string>
+    <string name="absence_empty_logs">No absences logged yet.</string>
+    <string name="absence_remove">Delete</string>
+
+    <!-- Import / Orphan sheets -->
+    <string name="import_xlsx_title">Import Excel Schedule</string>
+    <string name="import_backup_title">Restore User Backup</string>
+    <string name="import_meta_line">Academic year: %1$s · %2$d slots · %3$d exams · %4$d flags</string>
+    <string name="import_preserve_note">Your existing alarms, cancel/note overrides, colors, and absence logs are preserved.</string>
+    <string name="import_backup_line">Class: %1$s %2$s · %3$d alarms · %4$d overrides · %5$d absences</string>
+    <string name="import_backup_note">Official schedule tables stay untouched; only your personal data is updated.</string>
+    <string name="import_success_xlsx">Schedule updated (%1$s, %2$d slots)</string>
+    <string name="import_success_backup">Backup restored</string>
+    <string name="import_error_prefix">Import failed: %1$s</string>
+    <string name="orphan_title">Unmatched Active Alarms</string>
+    <string name="orphan_body">%1$d armed alarm(s) no longer match a slot key in the new schedule. Disable them or keep them for reference?</string>
+    <string name="orphan_disable_all">Disable all</string>
+    <string name="orphan_keep">Keep for now</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="settings_dynamic_color">Material You Colors</string>
+    <string name="settings_dynamic_color_desc">Applies wallpaper colors across surfaces, sheets, bars, and controls; subject colors stay clear.</string>
+    <string name="settings_dynamic_color_unavailable">Requires Android 12 or newer.</string>
+    <string name="settings_section_schedule">Schedule &amp; Files</string>
+    <string name="settings_class_group_row">Class &amp; group</string>
+    <string name="settings_import_xlsx">Import .xlsx Schedule</string>
+    <string name="settings_active_schedule_fmt">Active schedule: %1$s</string>
+    <string name="settings_source_meta">%1$s · %2$s · SHA %3$s</string>
+    <string name="settings_section_tech_info">Technical &amp; Version Info</string>
+    <string name="settings_tech_file_fmt">Source file: %1$s</string>
+    <string name="settings_tech_hash_fmt">File digest (SHA-256): %1$s</string>
+    <string name="settings_tech_schema_fmt">Schema version: v%1$d</string>
+    <string name="settings_section_alarms">Alarm Defaults</string>
+    <string name="settings_default_lead">Default lead time</string>
+    <string name="settings_default_snooze">Snooze duration</string>
+    <string name="settings_auto_arm">Auto-arm preset</string>
+    <string name="preset_manual">Manual only</string>
+    <string name="preset_practicals">Practicals &amp; exams</string>
+    <string name="preset_first_class">First class of day</string>
+    <string name="settings_use_device_tz">Use device local time zone</string>
+    <string name="settings_use_device_tz_desc">When off, all schedule times stay anchored to Europe/Istanbul (UTC+3).</string>
+    <string name="settings_section_oem">Reliable Alarm Checklist (3 Steps)</string>
+    <string name="oem_step1_title">1. Exact alarm permission</string>
+    <string name="oem_step2_title">2. Full-screen lock-screen alert</string>
+    <string name="oem_step3_title">3. Battery &amp; autostart</string>
+    <string name="oem_status_ok">Allowed</string>
+    <string name="oem_status_missing">Off</string>
+    <string name="oem_open_settings">Open Settings</string>
+    <string name="oem_tip_xiaomi">Xiaomi/Redmi/POCO (HyperOS/MIUI): Enable Autostart, set Battery Saver to \"No restrictions\", and allow \"Display pop-up windows while running in background\".</string>
+    <string name="oem_tip_samsung">Samsung (OneUI): Settings → Battery → Background usage limits → add AtaMed to \"Never sleeping apps\".</string>
+    <string name="oem_tip_huawei">Huawei/Honor/Oppo/Realme: Manage App Launch / Autostart manually and allow background activity.</string>
+    <string name="oem_tip_generic">Disable battery optimization for AtaMed in system settings.</string>
+    <string name="settings_section_backup">Backup &amp; Restore</string>
+    <string name="settings_export_backup">Export Backup (.json)</string>
+    <string name="settings_import_backup">Import Backup (.json)</string>
+    <string name="settings_section_language">Language</string>
+    <string name="lang_system">Auto</string>
+    <string name="lang_auto_hint">Auto: 1TR–3TR Turkish, 1EN–3EN English.</string>
+    <string name="lang_tr">Türkçe</string>
+    <string name="lang_en">English</string>
+    <string name="settings_section_support">Support &amp; About</string>
+    <string name="settings_copy_debug">Copy Debug Info</string>
+    <string name="settings_debug_copied">Debug info copied to clipboard</string>
+    <string name="settings_version_fmt">Version %1$s (%2$d)</string>
+</resources>

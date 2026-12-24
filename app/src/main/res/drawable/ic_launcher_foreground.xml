@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple geometric timetable-card + accent bar motif (no official seal) -->
+    <path
+        android:fillColor="#151922"
+        android:pathData="M34,30h40a6,6 0,0 1,6 6v36a6,6 0,0 1,-6 6h-40a6,6 0,0 1,-6 -6v-36a6,6 0,0 1,6 -6z" />
+    <path
+        android:fillColor="#4ADE80"
+        android:pathData="M34,30h4a0,0 0,0 1,0 0v48a0,0 0,0 1,0 0h-4a6,6 0,0 1,-6 -6v-36a6,6 0,0 1,6 -6z" />
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M45,42h25v5h-25zM45,52h18v4h-18zM45,61h22v4h-22z" />
+    <path
+        android:fillColor="#60A5FA"
+        android:pathData="M67,52m-4,0a4,4 0,1 0,8 0a4,4 0,1 0,-8 0" />
+</vector>

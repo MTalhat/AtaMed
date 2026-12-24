@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 1,
+  "academicYear": "2026-2027",
+  "sourceFileName": "2026-2027-atauni-tip.xlsx",
+  "sourceSha256": "b764a9a19dd76134fe4b4c7cdd250a25f041f48af86b5f11dd6d7d540354ee2f",
+  "totalClasses": 6,
+  "totalCommittees": 42,
+  "totalSlots": 9938,
+  "totalExams": 130,
+  "totalConflicts": 87,
+  "slotsByClass": {
+    "1EN": 1566,
+    "1TR": 1775,
+    "2EN": 1521,
+    "2TR": 1857,
+    "3EN": 1578,
+    "3TR": 1641
+  },
+  "slotsByType": {
+    "CONGRESS": 64,
+    "EXAM": 625,
+    "FIELD": 20,
+    "HOLIDAY": 1368,
+    "INDEPENDENT_STUDY": 2085,
+    "OTHER": 802,
+    "PRACTICAL": 1628,
+    "PROJECT": 64,
+    "THEORETIC": 3282
+  },
+  "conflictsByCategory": {
+    "DATE_MISMATCH": 1,
+    "HOLIDAY_DAY_SHIFT": 2,
+    "MISSING_IN_TIMETABLE": 1,
+    "PCT_ANOMALY": 2,
+    "ROOM_MISMATCH": 40,
+    "TIME_MISMATCH": 39,
+    "WRONG_YEAR": 2
+  },
+  "conflictsBySeverity": {
+    "HIGH": 33,
+    "MEDIUM": 1,
+    "MINOR": 53
+  },
+  "classes": [
+    {
+      "classCode": "1TR",
+      "language": "TR",
+      "allGroups": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "leafGroups": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "requiresSubGroup": false
+    },
+    {
+      "classCode": "2TR",
+      "language": "TR",
+      "allGroups": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "leafGroups": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "requiresSubGroup": false
+    },
+    {
+      "classCode": "3TR",
+      "language": "TR",
+      "allGroups": [
+        "A",
+        "A1",
+        "A2",
+        "B",
+        "B1",
+        "B2",
+        "C",
+        "C1",
+        "C2",
+        "D",
+        "D1",
+        "D2"
+      ],
+      "leafGroups": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2",
+        "D1",
+        "D2"
+      ],
+      "requiresSubGroup": true
+    },
+    {
+      "classCode": "1EN",
+      "language": "EN",
+      "allGroups": [
+        "E"
+      ],
+      "leafGroups": [
+        "E"
+      ],
+      "requiresSubGroup": false
+    },
+    {
+      "classCode": "2EN",
+      "language": "EN",
+      "allGroups": [
+        "E",
+        "E1",
+        "E2"
+      ],
+      "leafGroups": [
+        "E1",
+        "E2"
+      ],
+      "requiresSubGroup": true
+    },
+    {
+      "classCode": "3EN",
+      "language": "EN",
+      "allGroups": [
+        "E",
+        "E1",
+        "E2"
+      ],
+      "leafGroups": [
+        "E1",
+        "E2"
+      ],
+      "requiresSubGroup": true
+    }
+  ],
+  "highSeverityConflicts": [
+    {
+      "id": "CONFLICT_1EN_2027-04-30_TIME_MISMATCH_end_comitee_exam_theoric",
+      "classCode": "1EN",
+      "date": "2027-04-30",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 09:10–12:00",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 09:10–12:00",
+      "examScheduleValue": "13:30-16:50 @ Amfi 3",
+      "timetableValue": "09:10-12:00 @ Amfi 3"
+    },
+    {
+      "id": "CONFLICT_1EN_2026-05-15_WRONG_YEAR_ataturk_s_principles_and",
+      "classCode": "1EN",
+      "date": "2026-05-15",
+      "severity": "HIGH",
+      "category": "WRONG_YEAR",
+      "summaryTr": "Sınav Takvimi tarihi (2026-05-15) akademik yıl aralığı dışında.",
+      "summaryEn": "Exam Schedule date (2026-05-15) is outside the academic year range.",
+      "examScheduleValue": "2026-05-15 10:10-11:00 @ Online-DBS",
+      "timetableValue": "Not found in academic year"
+    },
+    {
+      "id": "CONFLICT_1EN_2026-05-15_WRONG_YEAR_turkish_language_final_e",
+      "classCode": "1EN",
+      "date": "2026-05-15",
+      "severity": "HIGH",
+      "category": "WRONG_YEAR",
+      "summaryTr": "Sınav Takvimi tarihi (2026-05-15) akademik yıl aralığı dışında.",
+      "summaryEn": "Exam Schedule date (2026-05-15) is outside the academic year range.",
+      "examScheduleValue": "2026-05-15 11:10-12:00 @ Online-DBS",
+      "timetableValue": "Not found in academic year"
+    },
+    {
+      "id": "CONFLICT_1TR_2027-04-30_TIME_MISMATCH_kurul_sonu_sinavi_teorik",
+      "classCode": "1TR",
+      "date": "2027-04-30",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 09:10–12:00",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 09:10–12:00",
+      "examScheduleValue": "13:30-16:50 @ Amfi 1-2",
+      "timetableValue": "09:10-12:00 @ Amfi 1-2"
+    },
+    {
+      "id": "CONFLICT_2EN_2026-11-19_TIME_MISMATCH_end_comitee_exam_theoric",
+      "classCode": "2EN",
+      "date": "2026-11-19",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:30–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:30–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 3",
+      "timetableValue": "13:30-15:50 @ Amfi 3"
+    },
+    {
+      "id": "CONFLICT_2EN_2027-01-14_TIME_MISMATCH_end_comitee_exam_theoric",
+      "classCode": "2EN",
+      "date": "2027-01-14",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:30–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:30–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 3",
+      "timetableValue": "13:30-15:50 @ Amfi 3"
+    },
+    {
+      "id": "CONFLICT_2EN_2027-03-18_TIME_MISMATCH_end_comitee_exam_theoric",
+      "classCode": "2EN",
+      "date": "2027-03-18",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 3",
+      "timetableValue": "13:00-15:50 @ Amfi 3"
+    },
+    {
+      "id": "CONFLICT_2EN_2027-04-29_TIME_MISMATCH_end_comitee_exam_theoric",
+      "classCode": "2EN",
+      "date": "2027-04-29",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 09:30–12:00 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 09:30–12:00 · Timetable: 13:00–15:50",
+      "examScheduleValue": "09:30-12:00 @ Amfi 3",
+      "timetableValue": "13:00-15:50 @ Amfi 3"
+    },
+    {
+      "id": "CONFLICT_2EN_2027-06-10_TIME_MISMATCH_end_comitee_exam_theoric",
+      "classCode": "2EN",
+      "date": "2027-06-10",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 3",
+      "timetableValue": "13:00-15:50 @ Amfi 3"
+    },
+    {
+      "id": "CONFLICT_2EN_2027-07-21_TIME_MISMATCH_make_up_exam_theoric",
+      "classCode": "2EN",
+      "date": "2027-07-21",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 3",
+      "timetableValue": "13:00-15:50 @ Amfi 1"
+    },
+    {
+      "id": "CONFLICT_2TR_2026-11-19_TIME_MISMATCH_kurul_sonu_sinavi_teorik",
+      "classCode": "2TR",
+      "date": "2026-11-19",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 1-2",
+      "timetableValue": "13:00-15:50 @ Amfi 1-2"
+    },
+    {
+      "id": "CONFLICT_2TR_2027-05-28_DATE_MISMATCH_yabanci_dil_ii_i_vize_si",
+      "classCode": "2TR",
+      "date": "2027-05-28",
+      "severity": "HIGH",
+      "category": "DATE_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 2027-05-28 · Ders Programı: 2026-12-04",
+      "summaryEn": "Exam Schedule: 2027-05-28 · Timetable: 2026-12-04",
+      "examScheduleValue": "2027-05-28 14:00-14:50 @ Online-DBS",
+      "timetableValue": "2026-12-04 14:00-14:50 @ Amfi 1-2"
+    },
+    {
+      "id": "CONFLICT_2TR_2026-12-17_TIME_MISMATCH_kurul_sonu_sinavi_teorik",
+      "classCode": "2TR",
+      "date": "2026-12-17",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 1-2",
+      "timetableValue": "13:00-15:50 @ Amfi 1-2"
+    },
+    {
+      "id": "CONFLICT_2TR_2027-01-14_TIME_MISMATCH_kurul_sonu_sinavi_teorik",
+      "classCode": "2TR",
+      "date": "2027-01-14",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 1-2",
+      "timetableValue": "13:00-15:50 @ Amfi 1-2"
+    },
+    {
+      "id": "CONFLICT_2TR_2027-04-29_TIME_MISMATCH_kurul_sonu_sinavi_teorik",
+      "classCode": "2TR",
+      "date": "2027-04-29",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 09:30–12:00 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 09:30–12:00 · Timetable: 13:00–15:50",
+      "examScheduleValue": "09:30-12:00 @ Amfi 1-2",
+      "timetableValue": "13:00-15:50 @ Amfi 1-2"
+    },
+    {
+      "id": "CONFLICT_2TR_2027-06-10_TIME_MISMATCH_kurul_sonu_sinavi_teorik",
+      "classCode": "2TR",
+      "date": "2027-06-10",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 1-2",
+      "timetableValue": "13:00-15:50 @ Amfi 1-2"
+    },
+    {
+      "id": "CONFLICT_2TR_2027-07-21_TIME_MISMATCH_butunleme_sinavi_teorik",
+      "classCode": "2TR",
+      "date": "2027-07-21",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:30–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:30–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 1-2",
+      "timetableValue": "13:30-15:50 @ Amfi 1"
+    },
+    {
+      "id": "CONFLICT_3EN_2026-10-23_TIME_MISMATCH_end_comitee_exam_theoric",
+      "classCode": "3EN",
+      "date": "2026-10-23",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:30–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:30–15:50",
+      "examScheduleValue": "13:30-16:50 @ Class 3",
+      "timetableValue": "13:30-15:50 @ Amfi 3"
+    },
+    {
+      "id": "CONFLICT_3EN_2026-11-20_TIME_MISMATCH_end_comitee_exam_theoric",
+      "classCode": "3EN",
+      "date": "2026-11-20",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:30–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:30–15:50",
+      "examScheduleValue": "13:30-16:50 @ Class 3",
+      "timetableValue": "13:30-15:50 @ Amfi 3"
+    },
+    {
+      "id": "CONFLICT_3EN_2026-12-18_TIME_MISMATCH_end_comitee_exam_theoric",
+      "classCode": "3EN",
+      "date": "2026-12-18",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:30–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:30–15:50",
+      "examScheduleValue": "13:30-16:50 @ Class 3",
+      "timetableValue": "13:30-15:50 @ Amfi 3"
+    },
+    {
+      "id": "CONFLICT_3EN_2027-01-15_TIME_MISMATCH_end_comitee_exam_theoric",
+      "classCode": "3EN",
+      "date": "2027-01-15",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Class 3",
+      "timetableValue": "13:00-15:50 @ Amfi 3"
+    },
+    {
+      "id": "CONFLICT_3EN_2027-03-19_TIME_MISMATCH_end_comitee_exam_theoric",
+      "classCode": "3EN",
+      "date": "2027-03-19",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Class 3",
+      "timetableValue": "13:00-15:50 @ Amfi 3"
+    },
+    {
+      "id": "CONFLICT_3EN_2027-04-30_TIME_MISMATCH_end_comitee_exam_theoric",
+      "classCode": "3EN",
+      "date": "2027-04-30",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Class 3",
+      "timetableValue": "13:00-15:50 @ Amfi 3"
+    },
+    {
+      "id": "CONFLICT_3EN_2027-06-11_TIME_MISMATCH_end_comitee_exam_theoric",
+      "classCode": "3EN",
+      "date": "2027-06-11",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Class 3",
+      "timetableValue": "13:00-15:50 @ Amfi 3"
+    },
+    {
+      "id": "CONFLICT_3EN_2027-07-23_TIME_MISMATCH_make_up_exam_theoric",
+      "classCode": "3EN",
+      "date": "2027-07-23",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 09:30–12:00",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 09:30–12:00",
+      "examScheduleValue": "13:30-16:50 @ Amfi 3",
+      "timetableValue": "09:30-12:00 @ Amfi 1"
+    },
+    {
+      "id": "CONFLICT_3TR_2026-11-20_TIME_MISMATCH_kurul_sonu_sinavi_teorik",
+      "classCode": "3TR",
+      "date": "2026-11-20",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 1-2-3",
+      "timetableValue": "13:00-15:50 @ Amfi 1-2"
+    },
+    {
+      "id": "CONFLICT_3TR_2026-12-18_TIME_MISMATCH_kurul_sonu_sinavi_teorik",
+      "classCode": "3TR",
+      "date": "2026-12-18",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 1-2-3",
+      "timetableValue": "13:00-15:50 @ Amfi 1-2"
+    },
+    {
+      "id": "CONFLICT_3TR_2027-01-15_TIME_MISMATCH_kurul_sonu_sinavi_teorik",
+      "classCode": "3TR",
+      "date": "2027-01-15",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 1-2-3",
+      "timetableValue": "13:00-15:50 @ Amfi 1-2"
+    },
+    {
+      "id": "CONFLICT_3TR_2027-03-19_TIME_MISMATCH_kurul_sonu_sinavi_teorik",
+      "classCode": "3TR",
+      "date": "2027-03-19",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 1-2-3",
+      "timetableValue": "13:00-15:50 @ Amfi 1-2"
+    },
+    {
+      "id": "CONFLICT_3TR_2027-06-11_TIME_MISMATCH_kurul_sonu_sinavi_teorik",
+      "classCode": "3TR",
+      "date": "2027-06-11",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 13:00–15:50",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 13:00–15:50",
+      "examScheduleValue": "13:30-16:50 @ Amfi 1-2-3",
+      "timetableValue": "13:00-15:50 @ Amfi 1-2"
+    },
+    {
+      "id": "CONFLICT_3TR_2027-07-23_TIME_MISMATCH_butunleme_sinavi_teorik",
+      "classCode": "3TR",
+      "date": "2027-07-23",
+      "severity": "HIGH",
+      "category": "TIME_MISMATCH",
+      "summaryTr": "Sınav Takvimi: 13:30–16:50 · Ders Programı: 09:10–12:00",
+      "summaryEn": "Exam Schedule: 13:30–16:50 · Timetable: 09:10–12:00",
+      "examScheduleValue": "13:30-16:50 @ Amfi 1-2-3",
+      "timetableValue": "09:10-12:00 @ Amfi 1"
+    },
+    {
+      "id": "CONFLICT_3EN_2027-04-23_HOLIDAY_DAY_SHIFT_apr23_sovereignty",
+      "classCode": "3EN",
+      "date": "2027-04-23",
+      "severity": "HIGH",
+      "category": "HOLIDAY_DAY_SHIFT",
+      "summaryTr": "Diğer sınıflar bu günü resmi tatil (APR23_SOVEREIGNTY) gösterirken 3EN programında ders görünüyor.",
+      "summaryEn": "Other classes mark this date as a holiday (APR23_SOVEREIGNTY), while 3EN lists regular sessions.",
+      "examScheduleValue": "Other classes: 2027-04-23 (RT)",
+      "timetableValue": "3EN: missing holiday on 2027-04-23"
+    },
+    {
+      "id": "CONFLICT_3EN_2027-04-24_HOLIDAY_DAY_SHIFT_apr23_sovereignty_shifted",
+      "classCode": "3EN",
+      "date": "2027-04-24",
+      "severity": "HIGH",
+      "category": "HOLIDAY_DAY_SHIFT",
+      "summaryTr": "3EN bu tatili (APR23_SOVEREIGNTY) 2027-04-23 yerine 2027-04-24 gününe yazmış.",
+      "summaryEn": "3EN lists this holiday (APR23_SOVEREIGNTY) on 2027-04-24 instead of 2027-04-23.",
+      "examScheduleValue": "Other classes: 2027-04-23 (RT)",
+      "timetableValue": "3EN: 2027-04-24 (RT)"
+    }
+  ]
+}
